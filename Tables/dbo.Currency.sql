@@ -1,0 +1,8 @@
+SET ANSI_NULLS ON
+SET QUOTED_IDENTIFIER ON
+
+CREATE TABLE [dbo].[Currency] (
+	[CurrencyCode] char(3) COLLATE SQL_Latin1_General_CP1_CI_AS NOT NULL,
+	[Name] nvarchar(50) COLLATE SQL_Latin1_General_CP1_CI_AS NOT NULL,
+	CONSTRAINT [PK_Currency] PRIMARY KEY([CurrencyCode]) WITH (FILLFACTOR=100) ON [PRIMARY]
+) ON [PRIMARY]

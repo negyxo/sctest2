@@ -1,0 +1,8 @@
+SET ANSI_NULLS ON
+SET QUOTED_IDENTIFIER ON
+
+CREATE TABLE [dbo].[InvoiceStatus] (
+	[StatusId] tinyint NOT NULL,
+	[Name] nvarchar(30) COLLATE SQL_Latin1_General_CP1_CI_AS NOT NULL,
+	CONSTRAINT [PK_InvoiceStatus] PRIMARY KEY([StatusId]) WITH (FILLFACTOR=100) ON [PRIMARY]
+) ON [PRIMARY]
